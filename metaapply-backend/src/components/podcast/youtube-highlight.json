@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_podcast_youtube_highlights",
+  "info": {
+    "displayName": "Youtube Highlight"
+  },
+  "options": {},
+  "attributes": {
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

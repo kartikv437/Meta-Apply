@@ -1,0 +1,36 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  background-color: #fff;
+  box-shadow: 0px 1px 5px rgba(0,0,0,0.15);
+  will-change: max-height;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 117px;
+  overflow: hidden;
+  transition: height 0.3s ease;
+  will-change: height;
+}
+
+.header.scrolled .toolbar {
+  height: 106px;
+}
+
+.navLink {
+  font-size: 16px;
+  font-weight: 500;
+  color: #031621;
+  text-decoration: none;
+  font-family: var(--font-heading);
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+/* .navLink:hover {
+  color: #FF3185;
+} */

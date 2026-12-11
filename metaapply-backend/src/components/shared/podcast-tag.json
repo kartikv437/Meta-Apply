@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_podcast_tags",
+  "info": {
+    "displayName": "PodcastTag"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,140 @@
+# MetaApply
+
+> MetaApply is a study abroad consultancy and platform helping students compare, shortlist, and apply to 650+ global universities in one place — across 30+ study destinations, with test prep, admissions, visa, and financing support. MetaApply serves a 75,000+ student community from 45+ global offices, with its India Global Excellence Centre in Noida and regional offices in the UAE, UK, and Brazil.
+
+## Study Destinations
+
+- [Study in Europe](https://metaapply.io/study-abroad-destination/study-in-europe): Universities, courses, intakes, and admissions guidance for Europe.
+  - Meta Title: Study in Europe- An Affordable Destination
+  - Meta Description : Want to Study in Europe? Explore 50+ countries, 2,692+ universities, affordable tuition, and post-study work visas of up to 24 months with MetaApply.
+- [Study in the UK](https://metaapply.io/study-abroad-destination/study-in-uk): Universities, courses, intakes, and admissions guidance for the UK.
+  - Meta Title: Study in UK: Benefits, Requirements, Eligibility & Cost of Study
+  - Meta Description : Want to Study in the UK? Know all about studying in the UK - top universities, the Graduate Visa route, costs, and admissions with MetaApply.
+- [Study in the USA](https://metaapply.io/study-abroad-destination/study-in-usa): Universities, courses, intakes, and admissions guidance for the USA.
+  - Meta Title: Study in USA: Benefits, Requirements, Eligibility Criteria & Cost.
+  - Meta Description: Want to Study in the USA? Know all about studying in the USA- benefits of studying in USA, top universities, intake, application, and more.
+- [Study in the UAE](https://metaapply.io/study-abroad-destination/study-in-uae): Universities, courses, intakes, and admissions guidance for the UAE.
+  - Meta Title: Study in UAE: Eligibility Criteria, Requirements & Cost of Study
+  - Meta Description: Want to Study in the UAE? Know all about studying in the UAE- benefits, top universities, intake, application, and key considerations.
+- [Study in Australia](https://metaapply.io/study-abroad-destination/study-in-australia): Universities, courses, intakes, and admissions guidance for Australia.
+  - Meta Title: Study in Australia: Benefits, Eligibility Criteria & Cost of Study
+  - Meta Description: Want to Study in Australia? Know all about studying in Australia- benefits, top universities, intake, application and more.
+- [Study in Malta](https://metaapply.io/study-abroad-destination/study-in-malta): Universities, courses, intakes, and admissions guidance for Malta.
+  - Meta Title: Study in Malta: Benefits, Requirements, Cost of Study & Univ.
+  - Meta Description : Want to Study in Malta? Know all about studying in Malta - English-taught degrees, Mediterranean living, costs, and admissions with MetaApply.
+- [Study in Canada](https://metaapply.io/study-abroad-destination/study-in-canada): Universities, courses, intakes, and admissions guidance for Canada.
+  - Meta Title: Study in Canada: Requirements, Eligibility Criteria & Cost of Study
+  - Meta Description : Want to Study in Canada? Know all about studying in Canada - affordable tuition, multicultural campuses, work options, and admissions with MetaApply.
+- [Study in France](https://metaapply.io/study-abroad-destination/study-in-france): Universities, courses, intakes, and admissions guidance for France.
+  - Meta Title: Study in France: Benefits, Eligibility Criteria, Documents & Cost.
+  - Meta Description: Want to Study in France? Know all about studying in France - benefits of studying in France, top universities, intake, application, and more.
+- [Study in Russia](https://metaapply.io/study-abroad-destination/study-in-russia): Universities, courses, intakes, and admissions guidance for Russia.
+  - Meta Title: Study in Russia | Quality Education at Low Cost
+  - Meta Description: Study in Russia and access globally valued education in medicine, engineering, and more at affordable tuition with vibrant cultural life.
+- [Study in Georgia (Tbilisi)](https://metaapply.io/study-abroad-destination/study-in-tbilisi-georgia): Universities, courses, intakes, and admissions guidance for Georgia.
+  - Meta Title: Study in Tbilisi, Georgia - MetaApply
+  - Meta Description : Want to Study in Tbilisi, Georgia? Know all about studying in Georgia - affordable medical and dentistry programmes, costs, and admissions with MetaApply.
+- [Study in Germany](https://metaapply.io/study-abroad-destination/study-in-germany): Universities, courses, intakes, and admissions guidance for Germany.
+  - Meta Title: Study in Germany: Benefits, Requirements, Eligibility & Cost of Study
+  - Meta Description : Want to Study in Germany? Know all about studying in Germany - 420+ universities, low or zero tuition fees, and admissions with MetaApply.
+- [Study in Ireland](https://metaapply.io/study-abroad-destination/study-in-ireland): Universities, courses, intakes, and admissions guidance for Ireland.
+  - Meta Title: Study in Ireland: Benefits, Requirements, Universities & Cost.
+  - Meta Description: Want to Study in Ireland? Know all about studying in Ireland - Benefits, top universities, intake, application, and key considerations.
+- [Study in Spain](https://metaapply.io/study-abroad-destination/study-in-spain): Universities, courses, intakes, and admissions guidance for Spain.
+  - Meta Title: Study in Spain: Benefits, Eligibility Criteria, Documents & Cost.
+  - Meta Description: Want to Study in Spain? Know all about studying in Spain, why you should study in Spain, benefits, top universities, intakes & more.
+- [Study in Singapore](https://metaapply.io/study-abroad-destination/study-in-singapore): Universities, courses, intakes, and admissions guidance for Singapore.
+  - Meta Title: Study in Singapore: Benefits, Requirements, Eligibility & more.
+  - Meta Description: Want to Study in Singapore? Know all about studying in Singapore- benefits, top universities, intake, application, and key considerations.
+- [Study in Malaysia](https://metaapply.io/study-abroad-destination/study-in-malaysia): Universities, courses, intakes, and admissions guidance for Malaysia.
+  - Meta Title: Study in Malaysia: Benefits, Requirements, Cost of Study of Univ.
+  - Meta Description: Want to Study in Malaysia? Know all about studying in Malaysia - benefits, top universities, intake and application.
+- [Study in Poland](https://metaapply.io/study-abroad-destination/study-in-poland): Universities, courses, intakes, and admissions guidance for Poland.
+  - Meta Title: Study in Poland: Benefits, Requirements, Eligibility & Cost of Study
+  - Meta Description : Want to Study in Poland? Know all about studying in Poland - affordable European-standard education, English-taught courses, and admissions with MetaApply.
+- [Study in Turkiye](https://metaapply.io/study-abroad-destination/study-in-turkiye): Universities, courses, intakes, and admissions guidance for Turkiye.
+  - Meta Title: Study in Türkiye: Benefits, Requirements, Cost & Universities
+  - Meta Description: Learn about opportunities and possibilities of studying in Türkiye. Explore top universities, intakes, and application processes.
+- [Study in the Netherlands](https://metaapply.io/study-abroad-destination/study-in-netherlands): Universities, courses, intakes, and admissions guidance for the Netherlands.
+  - Meta Title: Study in Netherlands: Benefits, Requirements, Cost of Study & Uni.
+  - Meta Description: Want to Study in the Netherlands? Know all about studying in the Netherlands- top universities, intake, application, and key considerations.
+- [Study in Albania](https://metaapply.io/study-abroad-destination/study-in-albania): Universities, courses, intakes, and admissions guidance for Albania.
+  - Meta Title: Study in Albania | Budget-Friendly European Education
+  - Meta Description: Choose Albania for cost-effective, quality education with growing international exposure in a peaceful and culturally rich setting.
+- [Study in Austria](https://metaapply.io/study-abroad-destination/study-in-austria): Universities, courses, intakes, and admissions guidance for Austria.
+  - Meta Title: Study in Austria | Top Universities & Affordable Education
+  - Meta Description: Explore studying in Austria with affordable tuition, top universities, and high-quality education for international students.
+- [Study in Monaco](https://metaapply.io/study-abroad-destination/study-in-monaco): Universities, courses, intakes, and admissions guidance for Monaco.
+  - Meta Title: Study in Monaco | Business and Hospitality Hub
+  - Meta Description: Study in Monaco and gain access to elite business and hospitality programmes in a secure, international environment by the Mediterranean.
+- [Study in Scotland](https://metaapply.io/study-abroad-destination/study-in-scotland): Universities, courses, intakes, and admissions guidance for Scotland.
+  - Meta Title: Study in Scotland | Top UK Universities
+  - Meta Description: Discover top-ranked universities, rich heritage, and cutting-edge research while studying in Scotland. You will get affordable education here.
+- [Study in Hungary](https://metaapply.io/study-abroad-destination/study-in-hungary): Universities, courses, intakes, and admissions guidance for Hungary.
+  - Meta Title: Study in Hungary: Benefits, Eligibility Criteria, Documents & Cost.
+  - Meta Description: Want to Study in Hungary? Know all about studying in Hungary- benefits, top universities, intake, application, and key considerations.
+- [Study in Guyana](https://metaapply.io/study-abroad-destination/study-in-guyana): Universities, courses, intakes, and admissions guidance for Guyana.
+  - Meta Title: Study in Guyana | Affordable MBBS Abroad
+  - Meta Description: Study MBBS in Guyana with English-medium education, clinical training, and globally recognised degrees in a cost-effective Caribbean setting.
+- [Study in Uzbekistan](https://metaapply.io/study-abroad-destination/study-in-uzbekistan): Universities, courses, intakes, and admissions guidance for Uzbekistan.
+  - Meta Title: Study in Uzbekistan – Affordable MBBS & Global Degrees
+  - Meta Description : Want to Study in Uzbekistan? Know all about studying in Uzbekistan - affordable MBBS, English-taught programmes, and admissions with MetaApply.
+- [Study in Kyrgyzstan](https://metaapply.io/study-abroad-destination/study-in-kyrgyzstan): Universities, courses, intakes, and admissions guidance for Kyrgyzstan.
+  - Meta Title: Study in Kyrgyzstan – Affordable Medical Education Abroad
+  - Meta Description: Explore affordable, English-taught courses in Kyrgyzstan—ideal for MBBS and study abroad aspirants seeking globally recognised degrees.
+- [Study in Kazakhstan](https://metaapply.io/study-abroad-destination/study-in-kazakhstan): Universities, courses, intakes, and admissions guidance for Kazakhstan.
+  - Meta Title: Study in Kazakhstan for Indian Students | MetaApply IE
+  - Meta Description: Study in Kazakhstan with affordable fees, NMC-approved universities, global degrees, and expert admission support from MetaApply IE.
+- [Study in Switzerland](https://metaapply.io/study-abroad-destination/study-in-switzerland): Universities, courses, intakes, and admissions guidance for Switzerland.
+  - Meta Title: Study in Switzerland: Benefits, Eligibility Criteria, Document & more
+  - Meta Description: Want to Study in Switzerland? Know all about studying in Switzerland, why you should study in Switzerland, benefits, top universities & more.
+- [Study in the West Indies](https://metaapply.io/study-abroad-destination/study-in-west-indies): Universities, courses, intakes, and admissions guidance for the West Indies.
+  - Meta Title: Study in West Indies: Benefits, Requirements, Eligibility & Cost.
+  - Meta Description: Want to Study in the West Indies? Know all about studying in the West Indies - benefits, top universities, intake, application, and more.
+- [Study in New Zealand](https://metaapply.io/study-abroad-destination/study-in-new-zealand): Universities, courses, intakes, and admissions guidance for New Zealand.
+  - Meta Title: Study in New Zealand: Benefits, Requirements, Eligibility & Cost.
+  - Meta Description: Want to Study in New Zealand? Know all about studying in New Zealand- benefits, top universities, intake, application, and key considerations.
+- [Study in South Korea](https://metaapply.io/study-abroad-destination/study-in-south-korea): Universities, courses, intakes, and admissions guidance for South Korea.
+  - Meta Title: Study in South Korea | Universities, Costs & Student Visa Guide
+  - Meta Description : Want to Study in South Korea? Know all about studying in South Korea - globally ranked universities, tech innovation, and admissions with MetaApply.
+- [Study in the Caribbean Islands](https://metaapply.io/study-abroad-destination/study-in-caribbean-islands): Universities, courses, intakes, and admissions guidance for the Caribbean Islands.
+  - Meta Title: Study in Caribbean Islands | MBBS & Beyond
+  - Meta Description : Want to Study in the Caribbean Islands? Know all about studying there - MBBS programmes, US-affiliated clinical rotations, and admissions with MetaApply.
+
+## Test Preparation
+
+- [IELTS Prep](https://metaapply.io/test-prep/ielts): IELTS coaching and preparation.
+- [TOEFL Prep](https://metaapply.io/test-prep/toefl): TOEFL coaching and preparation.
+- [SAT Prep](https://metaapply.io/test-prep/sat): SAT coaching and preparation.
+- [AP Prep](https://metaapply.io/test-prep/ap): AP coaching and preparation.
+- [dMAT Prep](https://metaapply.io/test-prep/dmat): dMAT coaching and preparation for Germany-bound Master's applicants.
+- [GRE Prep](https://metaapply.io/test-prep/gre): GRE coaching and preparation.
+- [GMAT Prep](https://metaapply.io/test-prep/gmat): GMAT coaching and preparation.
+- [PTE Prep](https://metaapply.io/test-prep/pte): PTE coaching and preparation.
+- [Duolingo Prep](https://metaapply.io/test-prep/duolingo): Duolingo English Test coaching and preparation.
+
+## Counselling & Admissions Services
+
+- [Premium Counselling](https://metaapply.io/premium-counselling): Personalised mentorship and end-to-end university admissions guidance.
+- [MBBS Abroad — BeADoctor](https://beadoctor.metaapply.io/): MetaApply's dedicated MBBS-abroad vertical — admissions, visas, and university selection for medical study abroad.
+- [Career Counselling](https://metaapplycareercounselling.io/): Psychometric testing and one-on-one career guidance.
+- [Next Step](https://metaapply.io/nextstep): Campus-to-career support — placement training, interview prep, and internships.
+
+## Company
+
+- [About MetaApply](https://metaapply.io/about-us): Who MetaApply is and how it works with students and partners.
+- [Contact MetaApply](https://metaapply.io/contact-us): Contact details for students and partners.
+
+## Partner With Us
+
+- [University Partner](https://metaapply.io/university-partner): For universities seeking student recruitment partnerships.
+- [Recruitment Partner](https://metaapply.io/recruitment-partner): For agents and counsellors partnering with MetaApply.
+- [MetaApply Amplify](https://metaapply.io/metaapply-amplify): Marketing and visibility services for partner universities.
+
+## Optional
+
+- [Loan Calculator](https://metaapply.io/check-your-loan-eligibility): Education loan eligibility calculator.
+- [Visa Success Calculator](https://metaapply.io/visa-success-calculator): Visa approval likelihood estimator.
+- [Budget Calculator](https://metaapply.io/cost-budget-calculator): Study abroad cost/budget calculator.
+- [Blogs](https://metaapply.io/blogs): Study abroad articles and guides.
+- [Study Abroad Centres](https://metaapply.io/india): MetaApply's India experience centres (Ahmedabad, Bengaluru, Hyderabad, Jaipur, Kolkata, Noida, Pune).

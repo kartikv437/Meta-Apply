@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_common_course_plan_features",
+  "info": {
+    "displayName": "course-plan-feature"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

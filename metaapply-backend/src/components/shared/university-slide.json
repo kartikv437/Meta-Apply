@@ -1,0 +1,64 @@
+{
+  "collectionName": "components_shared_university_slides",
+  "info": {
+    "displayName": "University Slide"
+  },
+  "options": {},
+  "attributes": {
+    "leftImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "backgroundType": {
+      "type": "enumeration",
+      "enum": [
+        "color",
+        "image"
+      ]
+    },
+    "backgroundColor": {
+      "type": "string"
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "applyNowUrl": {
+      "type": "string"
+    },
+    "openInNewTab": {
+      "type": "boolean"
+    },
+    "order": {
+      "type": "string"
+    },
+    "badgeTitle": {
+      "type": "string"
+    },
+    "badgeClass": {
+      "type": "string"
+    },
+    "textColor": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

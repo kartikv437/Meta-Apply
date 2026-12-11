@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "redirects",
+  "info": {
+    "singularName": "redirect",
+    "pluralName": "redirects",
+    "displayName": "Redirect"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "old_url": {
+      "type": "string"
+    },
+    "new_url": {
+      "type": "string"
+    },
+    "redirect_type": {
+      "type": "enumeration",
+      "enum": [
+        "permanent_301",
+        "temporary_302"
+      ]
+    },
+    "is_active": {
+      "type": "boolean"
+    },
+    "action_type": {
+      "type": "enumeration",
+      "default": "redirect",
+      "enum": [
+        "redirect",
+        "rewrite"
+      ]
+    }
+  }
+}

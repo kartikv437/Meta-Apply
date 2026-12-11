@@ -1,0 +1,8 @@
+body header:first-of-type:not(.lp-header),
+body footer:first-of-type,body:has(.lp-header) .sticky-widgets   {
+  display: none !important;
+}
+
+body:has(.lp-header) #whatsapp-chat-widget{
+  display: none !important;
+}

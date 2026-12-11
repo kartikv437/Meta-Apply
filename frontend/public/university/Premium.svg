@@ -1,0 +1,30 @@
+<svg width="422" height="108" viewBox="0 0 422 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6304_18063)">
+<path d="M0 0H422V108H0V0Z" fill="url(#paint0_linear_6304_18063)"/>
+<g filter="url(#filter0_f_6304_18063)">
+<ellipse cx="75.1101" cy="106" rx="88.9461" ry="54" fill="#3C0019"/>
+</g>
+<g filter="url(#filter1_f_6304_18063)">
+<ellipse cx="352.325" cy="55" rx="54.8501" ry="44" fill="#540022"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_6304_18063" x="-133.95" y="-68.1143" width="418.121" height="348.229" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="60.0572" result="effect1_foregroundBlur_6304_18063"/>
+</filter>
+<filter id="filter1_f_6304_18063" x="153.593" y="-132.883" width="397.465" height="375.765" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="71.9413" result="effect1_foregroundBlur_6304_18063"/>
+</filter>
+<linearGradient id="paint0_linear_6304_18063" x1="0" y1="54" x2="422" y2="54" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00156B"/>
+<stop offset="1" stop-color="#020F43"/>
+</linearGradient>
+<clipPath id="clip0_6304_18063">
+<path d="M0 0H422V108H0V0Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

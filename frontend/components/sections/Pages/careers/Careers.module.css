@@ -1,0 +1,243 @@
+.outerWrap {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2em;
+    box-shadow: 0 8px 11px 0 rgba(0, 0, 0, 0.15);
+}
+
+.opportunityListing h1,
+.opportunityListing h1 span {
+    font-family: var(--font-heading);
+}
+
+.opportunityListing h4 {
+    font-family: var(--font-heading);
+    font-size: 28px;
+}
+
+.opportunityListing span,
+.opportunityListing p,
+.opportunityListing small {
+    font-family: var(--font-body);
+}
+
+.opportunityListing li {
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+
+/* ===== CTA ===== */
+.callToAction {
+    padding-top: 0;
+    background: url(../../../../public/careers/cta-bg.png);
+    text-align: center;
+    border-radius: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 2em;
+}
+
+/* ===== Testimonials ===== */
+.successBg {
+    background: url(../../../../public//careers/courses-bg.png);
+    color: #fff;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.successVideo {
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.vBox {
+    flex: 1 1 380px;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    height: 320px;
+    border-radius: 12px;
+}
+
+.vBox iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ===== Strength / pink bg ===== */
+.pinkBg {
+    background: linear-gradient(180deg, transparent, #FFE5F0);
+}
+
+.whiteOuterLayer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.wrappWhite {
+    background: #fff;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    padding: 2em;
+    text-align: center;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Connect ===== */
+.platformBox {
+    background: #fff;
+    box-shadow: 0 8px 13.8px 0 rgba(0, 0, 0, 0.10);
+    border-radius: 10px;
+    padding: 2em 3em 1em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.platforms {
+    display: flex;
+    gap: 1.5em;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1199px) and (min-width: 900px) {
+    .vBox {
+        height: 240px;
+    }
+
+    .CareerBanner :global(.bannerSectionn) {
+        flex-direction: row;
+        padding: 0;
+    }
+
+    .CareerBanner :global(.bannerSectionnright) {
+        max-width: 430px;
+        align-self: flex-end;
+    }
+
+    .opportunityListing h4 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 899px) and (min-width: 600px) {
+    .vBox {
+        height: 240px;
+    }
+
+    .opportunityListing h4 {
+        font-size: 20px;
+    }
+
+    .CareerBanner :global(.bannerSectionn) {
+        padding: 3em 0 0;
+        text-align: center;
+        gap: 0;
+    }
+
+    .CareerBanner :global(.bannerSectionnLeft) {
+        text-align: center;
+    }
+
+    .CareerBanner :global(.bannerSectionnLeft) h1 {
+        font-size: 38px;
+    }
+
+    .CareerBanner :global(.bannerSectionnLeft) p {
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+
+    .CareerBanner :global(.bannerSectionnright) {
+        max-width: 480px;
+    }
+
+    .CareerBanner .wrappWhite {
+        padding: 1em;
+    }
+
+    .whiteOuterLayer {
+        gap: 10px;
+    }
+
+    .platformBox {
+        justify-content: center;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .platforms {
+        gap: 20px;
+    }
+
+    .vBox {
+        height: 150px;
+    }
+}
+
+@media screen and (max-width: 599px) {
+    .platformBox {
+        justify-content: center;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .whiteOuterLayer {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .platforms {
+        gap: 12px;
+    }
+
+    .successVideo {
+        flex-direction: column;
+    }
+
+    .vBox {
+        height: 204px;
+        flex: none;
+    }
+
+    .opportunityListing h4 {
+        font-size: 20px;
+    }
+
+    .outerWrap {
+        padding: 1em 1.4em 1.6em;
+    }
+
+    .CareerBanner :global(.bannerSectionn) {
+        padding: 3em 0 0;
+        text-align: center;
+        gap: 0;
+    }
+
+    .CareerBanner :global(.bannerSectionnLeft) {
+        text-align: center;
+    }
+
+    .CareerBanner :global(.bannerSectionnLeft) h1 {
+        font-size: 30px;
+        line-height: normal;
+    }
+
+    .CareerBanner :global(.bannerSectionnLeft) p {
+        margin-top: 10px;
+        margin-bottom: 0;
+        font-size: 16px;
+    }
+
+    .CareerBanner :global(.bannerSectionnright) {
+        max-width: 480px;
+    }
+}

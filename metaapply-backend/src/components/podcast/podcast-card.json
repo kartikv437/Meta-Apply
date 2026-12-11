@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_podcast_podcast_cards",
+  "info": {
+    "displayName": "Podcast Card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "podcastDate": {
+      "type": "date"
+    },
+    "tags": {
+      "type": "component",
+      "component": "shared.podcast-tag",
+      "repeatable": true
+    },
+    "url": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

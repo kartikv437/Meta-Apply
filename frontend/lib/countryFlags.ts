@@ -1,0 +1,46 @@
+const COUNTRY_FLAGS: Record<string, string> = {
+    Finland: "/university/flags/Finland.svg",
+    "New Zealand": "/university/flags/NewZealand.svg",
+    Kyrgyzstan: "/university/flags/Kyrgyzstan.svg",
+    Netherlands: "/university/flags/Netherlands.svg",
+    "United States of America": "/university/flags/USA.svg",
+    Malaysia: "/university/flags/Malaysia.svg",
+    Germany: "/university/flags/Germany.svg",
+    Uzbekistan: "/university/flags/Uzbekistan.svg",
+    Lithuania: "/university/flags/Lithuania.svg",
+    Hungary: "/university/flags/hungary-flag.svg",
+    Cyprus: "/university/flags/Cyprus.svg",
+    Switzerland: "/university/flags/Switzerland.svg",
+    Malta: "/university/flags/Malta.svg",
+    Australia: "/university/flags/australia.svg",
+    Mauritius: "/university/flags/mauritius.svg",
+    Albania: "/university/flags/Albania.svg",
+    China: "/university/flags/China.svg",
+    India: "/university/flags/India.svg",
+    Greece: "/university/flags/Greece.svg",
+    Austria: "/university/flags/Austria.svg",
+    "United Arab Emirates": "/university/flags/UAE.svg",
+    Poland: "/university/flags/Poland.svg",
+    "Korea (the Republic of)": "/university/flags/Southkorea.svg",
+    Canada: "/university/flags/Canada.svg",
+    Afghanistan: "/university/flags/Afghanistan.svg",
+    Ireland: "/university/flags/Ireland.svg",
+    "Iran (Islamic Republic of)": "/university/flags/Iran.svg",
+    France: "/university/flags/France.svg",
+    Grenada: "/university/flags/Grenada.svg",
+    Georgia: "/university/flags/Georgia.svg",
+    Spain: "/university/flags/Spain.svg",
+    "Saint Lucia": "/university/flags/saint-lucia.svg",
+    Turkey: "/university/flags/Turkey.svg",
+    "United Kingdom of Great Britain and Northern Ireland": "/university/flags/uk.svg",
+    Singapore: "/university/flags/Singapore.svg",
+    "Russian Federation": "/university/flags/Russia.svg",
+    Kazakhstan: "/university/flags/Kazakhstan.svg",
+    Anguilla: "/university/flags/Anguilla.svg",
+};
+
+export function getCountryFlag(country?: string | null) {
+    if (!country) return null;
+
+    return COUNTRY_FLAGS[country] ?? null;
+}

@@ -1,0 +1,61 @@
+{
+  "collectionName": "components_shared_seos",
+  "info": {
+    "displayName": "seo"
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "focusKeyphrase": {
+      "type": "string"
+    },
+    "canonicalURL": {
+      "type": "string"
+    },
+    "robotsIndex": {
+      "type": "boolean",
+      "default": true
+    },
+    "robotsFollow": {
+      "type": "boolean",
+      "default": true
+    },
+    "ogTitle": {
+      "type": "string"
+    },
+    "ogDescription": {
+      "type": "text"
+    },
+    "ogURL": {
+      "type": "string"
+    },
+    "ogType": {
+      "type": "string"
+    },
+    "ogSiteName": {
+      "type": "string"
+    },
+    "ogImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "twitterCard": {
+      "type": "string"
+    },
+    "twitterSite": {
+      "type": "string"
+    },
+    "schema": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

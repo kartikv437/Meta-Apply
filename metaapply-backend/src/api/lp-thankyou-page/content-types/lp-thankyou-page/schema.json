@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "lp_thankyou_pages",
+  "info": {
+    "singularName": "lp-thankyou-page",
+    "pluralName": "lp-thankyou-pages",
+    "displayName": "LP Thankyou Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid"
+    },
+    "thankyouUrl": {
+      "type": "text"
+    },
+    "whatsappUrl": {
+      "type": "string"
+    },
+    "headScripts": {
+      "type": "text"
+    },
+    "bodyStartScripts": {
+      "type": "text"
+    },
+    "bodyEndScripts": {
+      "type": "text"
+    }
+  }
+}

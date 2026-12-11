@@ -1,0 +1,139 @@
+{
+  "kind": "collectionType",
+  "collectionName": "faqs",
+  "info": {
+    "singularName": "faq",
+    "pluralName": "faqs",
+    "displayName": "FAQ"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "question": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "answer": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "category": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "enum": [
+        "Study Abroad",
+        "TestPrep",
+        "University Partner",
+        "For Students",
+        "For Institutions"
+      ]
+    },
+    "order": {
+      "type": "integer",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "page": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "enum": [
+        "home",
+        "metafly",
+        "metainsure",
+        "metastay",
+        "metafinance",
+        "k-12",
+        "nextstep",
+        "premium-counselling",
+        "recruitment-partner",
+        "franchise-partner",
+        "university-partner",
+        "metaapply-amplify",
+        "study-abroad",
+        "study-in-europe",
+        "study-in-uk",
+        "study-in-usa",
+        "study-in-uae",
+        "study-in-australia",
+        "study-in-malta",
+        "study-in-canada",
+        "study-in-france",
+        "study-in-russia",
+        "study-in-tbilisi-georgia",
+        "study-in-germany",
+        "study-in-greece",
+        "study-in-ireland",
+        "study-in-spain",
+        "study-in-singapore",
+        "study-in-malaysia",
+        "study-in-poland",
+        "study-in-turkiye",
+        "study-in-netherlands",
+        "study-in-albania",
+        "study-in-austria",
+        "study-in-monaco",
+        "study-in-scotland",
+        "study-in-hungary",
+        "study-in-guyana",
+        "study-in-uzbekistan",
+        "study-in-kyrgyzstan",
+        "study-in-kazakhstan",
+        "study-in-switzerland",
+        "study-in-west-indies",
+        "study-in-new-zealand",
+        "study-in-south-korea",
+        "study-in-caribbean-islands",
+        "test-prep",
+        "ielts",
+        "toefl",
+        "pte",
+        "oet",
+        "duolingo",
+        "gre",
+        "gmat",
+        "sat",
+        "act",
+        "ap",
+        "noic",
+        "meet-misa",
+        "centres",
+        "ahmedabad-study-abroad-centre",
+        "bengaluru-study-abroad-centre",
+        "hyderabad-study-abroad-centre",
+        "jaipur-study-abroad-centre",
+        "kolkata-study-abroad-centre",
+        "noida-study-abroad-centre",
+        "pune-study-abroad-centre",
+        "student-ambassador",
+        "dmat",
+        "india",
+        "noida"
+      ]
+    }
+  }
+}

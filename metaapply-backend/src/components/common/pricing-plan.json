@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_common_pricing_plans",
+  "info": {
+    "displayName": "pricing-plan"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "price": {
+      "type": "string"
+    },
+    "oldPrice": {
+      "type": "string"
+    },
+    "discountText": {
+      "type": "string"
+    },
+    "buttonURL": {
+      "type": "text"
+    },
+    "cardColor": {
+      "type": "string"
+    },
+    "Features": {
+      "type": "component",
+      "component": "common.course-plan-feature",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

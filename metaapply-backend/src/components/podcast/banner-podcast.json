@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_podcast_banner_podcasts",
+  "info": {
+    "displayName": "Banner Podcast"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

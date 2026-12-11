@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_menu_items",
+  "info": {
+    "displayName": "Item"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "tag": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

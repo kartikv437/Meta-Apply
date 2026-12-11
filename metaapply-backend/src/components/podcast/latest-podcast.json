@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_podcast_latest_podcasts",
+  "info": {
+    "displayName": "Latest Podcast"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,56 @@
+/* ===== BADGE PILL COLORS ===== */
+.elite {
+    background-color: #000000 !important;
+}
+/* .elite .badgeIcon {
+    color: #FFB800;
+} */
+.elite .badgeText {
+    color: #FFC80B !important;
+}
+
+.premium {
+    background-color: #0041A6 !important;
+}
+/* .premium .badgeIcon {
+    color: #fff;
+} */
+.premium .badgeText {
+    color: #fff !important;
+}
+
+.featured {
+    background-color: #F2812F !important;
+}
+/* .featured .badgeIcon {
+    color: #fff;
+} */
+.featured .badgeText {
+    color: #fff !important;
+}
+
+/* ===== FOLD CORNER COLORS (apna alag color yahan daalein) ===== */
+.eliteFold {
+    background-color: #000000 !important;
+}
+
+.premiumFold {
+    background-color: #0011A4 !important;
+}
+
+.featuredFold {
+    background-color: #AE4900 !important;
+}
+
+/* Left University logo */
+.eliteShadow {
+    box-shadow: 0 2px 20px #fdfdfd5c;
+}
+
+.premiumShadow {
+    box-shadow: 0 2px 20px #fdfdfd5c;
+}
+
+.featuredShadow {
+    box-shadow: 0 2px 20px #fdfdfd5c;
+}

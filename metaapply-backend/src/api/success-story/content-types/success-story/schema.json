@@ -1,0 +1,131 @@
+{
+  "kind": "collectionType",
+  "collectionName": "success_stories",
+  "info": {
+    "singularName": "success-story",
+    "pluralName": "success-stories",
+    "displayName": "Success Story"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "role": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "description": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "order": {
+      "type": "integer",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "content": {
+      "type": "dynamiczone",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "components": [
+        "success-story.video-story",
+        "success-story.testimonial-story"
+      ]
+    },
+    "page": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true,
+      "enum": [
+        "home",
+        "metafly",
+        "metafinance",
+        "metastay",
+        "metainsure",
+        "recruitment-partner",
+        "university-partner",
+        "metaapply-amplify",
+        "study-abroad",
+        "test-prep",
+        "ielts",
+        "toefl",
+        "pte",
+        "oet",
+        "duolingo",
+        "gre",
+        "gmat",
+        "sat",
+        "act",
+        "ap",
+        "ahmedabad-study-abroad-centre",
+        "bengaluru-study-abroad-centre",
+        "hyderabad-study-abroad-centre",
+        "jaipur-study-abroad-centre",
+        "kolkata-study-abroad-centre",
+        "noida-study-abroad-centre",
+        "pune-study-abroad-centre",
+        "student-ambassador",
+        "centres"
+      ]
+    },
+    "type": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "enum": [
+        "video",
+        "testimonial"
+      ]
+    },
+    "ctaText": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "ctaUrl": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}
