@@ -20,7 +20,7 @@ const contactCards = [
     {
         icon: '/contact-us/mail-img.svg',
         title: 'Email Us at',
-        value: 'info@metaapply.io',
+        value: 'connect@metaapply.io',
     },
 ];
 

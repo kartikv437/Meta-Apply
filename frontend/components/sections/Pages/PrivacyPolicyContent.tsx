@@ -261,7 +261,7 @@ export default function PrivacyPolicyContent() {
                         Center 1, M Floor, The Meydan Hotel<br/>
                         Nad Al Sheba, Dubai, U.A.E</Typography>
                     
-                    <Typography component="p">info@metaapply.io<br/>
+                    <Typography component="p">connect@metaapply.io<br/>
                         +97156 2022750</Typography>
                     
                     <Typography component="p"><strong>Regional Office</strong></Typography>

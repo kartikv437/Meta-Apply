@@ -285,7 +285,7 @@ export default function Footer({ footer }: { footer: FooterData | null }) {
               <Box sx={{ display: "flex", gap: { xs: 5, md: 2, lg: 1, xl: 6 }, mt: 1.5, justifyContent: { xs: 'start', md: 'space-between', xl: 'start' } }}>
                 <Typography fontWeight={700} variant="body06" sx={footerDownLg({ fontSize: "12px" })}>
                   <EmailIcon sx={{ fontSize: 15, mr: 0.5 }} />
-                  <Link href="mailto:info@metaapply.io" style={linkStyle}>info@metaapply.io</Link>
+                  <Link href="mailto:connect@metaapply.io" style={linkStyle}>connect@metaapply.io</Link>
                 </Typography>
               </Box>
             </Box>
